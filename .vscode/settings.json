@@ -1,0 +1,10 @@
+{
+    "workbench.colorCustomizations": {
+        "editor.background": "#00000000",
+        "sideBar.background": "#00000000",
+        "activityBar.background": "#00000000",
+        "panel.background": "#00000000",
+        "minimap.background": "#00000000",
+        "scrollbar.shadow": "#00000000"
+    }
+}
